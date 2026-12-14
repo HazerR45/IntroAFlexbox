@@ -1,0 +1,19 @@
+* {box-sizing: border-box; 
+    margin: 0;}
+
+article {background-color: red; 
+    border: 2px solid green; 
+    padding: 15px; 
+    text-align: center;}
+
+section {align-items: stretch; 
+    display: flex; 
+    flex-wrap: wrap; 
+    height: 150px; 
+    justify-content: center;}
+
+#art1 {width: 100%;}
+
+#art2 {width: 75%;}
+
+#art3 {width: 50%;}
